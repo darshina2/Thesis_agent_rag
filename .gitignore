@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+__init__.py
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# raw data
+archive/
+markdown/
+manifest/
+summary/
+mapegy/
+*.txt
+*.zip
+*.docx
+*.db
+
+# Environments
+
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
